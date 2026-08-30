@@ -53,18 +53,21 @@
   images, and your settings live in files on your Mac and never leave it.</p>
   <p>The app talks to the network only in these ways, each on your behalf:</p>
   <ul>
-    <li><strong>Fetching artwork.</strong> The curator downloads openly
-    licensed images from public sources (such as Openverse and the iTunes
-    Search API) matched to the words on your board. These are ordinary
+    <li><strong>Fetching artwork.</strong> The curator downloads images
+    from public sources — the iTunes Search API, Wikipedia/Wikimedia, and
+    Openverse — matched to the words on your board. These are ordinary
     image requests; nothing about you is sent beyond them.</li>
-    <li><strong>The Spotify player card.</strong> If your board links a
-    playlist, the standard Spotify embed is shown. Spotify's own
+    <li><strong>Spotify.</strong> If your board links a playlist, the
+    standard Spotify embed is shown — Spotify's own
     <a href="https://www.spotify.com/legal/privacy-policy/">privacy policy</a>
-    governs that frame.</li>
-    <li><strong>Optional AI curation.</strong> If you choose to add your own
-    Anthropic API key, the text of your board is sent to Anthropic to derive
-    the look. Without a key, curation runs entirely offline. Your key is
-    stored only on your Mac.</li>
+    governs that frame. If you additionally connect Spotify developer
+    credentials, the app reads that playlist's track list from Spotify's
+    API to guide curation.</li>
+    <li><strong>Optional AI curation.</strong> If you enable it with your
+    own Anthropic credentials, the text of your board is sent to Anthropic
+    to derive the look. Otherwise the look is derived by an on-device
+    parser — no text leaves your Mac, though image fetching still occurs
+    as described above. Credentials are stored only on your Mac.</li>
   </ul>
   <p class="quiet">That is the complete list. If a future version changes
   it, this page changes first.</p>
