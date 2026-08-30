@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Vision Board</title>
+<style>
+  :root{
+    --bg:#F6F4F0; --card:#FFFFFF; --ink:#1C1917; --dim:#6B655C;
+    --accent:#A8842F; --line:#E4E0D8;
+  }
+  @media (prefers-color-scheme: dark){ :root{
+    --bg:#0C0A0E; --card:#141118; --ink:#EFEDE6; --dim:#9A948A;
+    --accent:#C9A870; --line:#26222C;
+  }}
+  *{box-sizing:border-box}
+  body{margin:0;background:var(--bg);color:var(--ink);
+    font:16px/1.65 -apple-system,BlinkMacSystemFont,"Helvetica Neue",sans-serif;
+    padding:0 20px 80px}
+  .wrap{max-width:640px;margin:0 auto}
+  header{padding:72px 0 40px;border-bottom:1px solid var(--line)}
+  h1{font-family:Georgia,"Times New Roman",serif;font-weight:500;
+    font-size:40px;margin:0 0 10px;letter-spacing:-0.01em}
+  h1 span{color:var(--accent)}
+  .lede{color:var(--dim);margin:0;max-width:52ch}
+  section{padding:36px 0 0}
+  h2{font-size:13px;letter-spacing:.16em;text-transform:uppercase;
+    color:var(--accent);margin:0 0 14px;font-weight:600}
+  p{margin:0 0 14px;max-width:60ch}
+  ul{margin:0 0 14px;padding-left:20px;max-width:58ch}
+  li{margin:6px 0}
+  a{color:var(--accent)}
+  .quiet{color:var(--dim);font-size:14px}
+  code{font:13px ui-monospace,Menlo,monospace;background:var(--card);
+    border:1px solid var(--line);border-radius:5px;padding:1px 6px}
+  footer{margin-top:56px;padding-top:18px;border-top:1px solid var(--line);
+    color:var(--dim);font-size:13px}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header>
+  <h1>Vision <span>Board</span></h1>
+  <p class="lede">A native macOS app that turns your own words and images
+  into a living wallpaper — a wall of pictures, quotes, and light that
+  curates itself around what you write. Everything happens on your Mac.</p>
+</header>
+
+<section id="privacy">
+  <h2>Privacy Policy</h2>
+  <p><strong>Vision Board collects no data.</strong> There are no accounts,
+  no analytics, no telemetry, and no servers of ours. Your board, your
+  images, and your settings live in files on your Mac and never leave it.</p>
+  <p>The app talks to the network only in these ways, each on your behalf:</p>
+  <ul>
+    <li><strong>Fetching artwork.</strong> The curator downloads openly
+    licensed images from public sources (such as Openverse and the iTunes
+    Search API) matched to the words on your board. These are ordinary
+    image requests; nothing about you is sent beyond them.</li>
+    <li><strong>The Spotify player card.</strong> If your board links a
+    playlist, the standard Spotify embed is shown. Spotify's own
+    <a href="https://www.spotify.com/legal/privacy-policy/">privacy policy</a>
+    governs that frame.</li>
+    <li><strong>Optional AI curation.</strong> If you choose to add your own
+    Anthropic API key, the text of your board is sent to Anthropic to derive
+    the look. Without a key, curation runs entirely offline. Your key is
+    stored only on your Mac.</li>
+  </ul>
+  <p class="quiet">That is the complete list. If a future version changes
+  it, this page changes first.</p>
+</section>
+
+<section id="support">
+  <h2>Support</h2>
+  <p>Questions, trouble, or ideas: open an issue on the
+  <a href="https://github.com/maxwelljenkins777/Vision">Vision Board
+  repository</a>, and it will be seen.</p>
+</section>
+
+<section id="fetch-agent">
+  <h2>For Image Source Operators</h2>
+  <p>Vision Board's fetcher identifies itself with a User-Agent linking to
+  this page, e.g. <code>VisionBoard (+https://maxwelljenkins777.github.io/)</code>. It requests
+  a small number of images per day per user, honors your API terms, and
+  caches locally so repeat requests are rare. To reach the developer about
+  its behavior, use the repository link above.</p>
+</section>
+
+<footer>Vision Board · made on a Mac, for a Mac · nothing leaves your machine</footer>
+</div>
+</body>
+</html>
